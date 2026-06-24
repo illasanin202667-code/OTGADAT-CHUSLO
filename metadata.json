@@ -1,0 +1,6 @@
+{
+  "name": "Таємне Число",
+  "description": "Захоплююча настільна гра на один телефон для друзів, де один загадує число, а інший намагається його вгадати за обмежену кількість спроб і час.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
